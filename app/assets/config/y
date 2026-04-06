@@ -1,0 +1,2 @@
+mkdir -p app/assets/config
+touch app/assets/config/manifest.js
